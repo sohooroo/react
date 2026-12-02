@@ -1,13 +1,12 @@
+import MyComponent from "./components/MyComponent";
 
-import './App.css'
-
-function App() {
-
+const App = () => {
   return (
-    <main>
+    <div>
+      <h1>Context API Example</h1>
+      <MyComponent />
+    </div>
+  );
+};
 
-    </main>
-  )
-}
-
-export default App
+export default App;
